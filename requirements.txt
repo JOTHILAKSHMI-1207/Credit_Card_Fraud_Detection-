@@ -1,0 +1,10 @@
+# Credit Card Fraud Detection - Streamlit application and notebook dependencies
+# App packages verified with Python 3.12.10 (venv312)
+streamlit==1.69.0
+pandas==3.1.2
+numpy==2.5.5
+scikit-learn==1.6.1
+joblib==1.6.0
+matplotlib
+seaborn
+imbalanced-learn
