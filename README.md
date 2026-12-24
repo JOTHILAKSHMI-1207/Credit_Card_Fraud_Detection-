@@ -186,14 +186,48 @@ During the Streamlit demonstration using the full original dataset:
 
 ---
 
+## 📸 Screenshots
+
+### Batch Prediction (CSV Upload)
+
+![Batch Prediction Results](screenshots/batch_prediction.png)
+
+*Batch prediction on 9 sample transactions: 6 genuine, 3 suspicious, with fraud probability for each transaction.*
+
+### Single Transaction Prediction (Demo)
+
+![Single Transaction Prediction Demo](screenshots/single_prediction.png)
+
+*Single-transaction demonstration with manually entered transaction details, adjustable fraud probability threshold, and instant prediction result.*
+
+### Exploratory Data Analysis – Correlation Heatmap
+
+![Correlation Heatmap of Credit Card Transactions](screenshots/eda_heatmap.png)
+
+*Correlation heatmap showing relationships between transaction features, amount, and the fraud class.*
+
+### Model Evaluation – ROC Curve Comparison
+
+![ROC Curve Comparison](screenshots/model_evaluation.png)
+
+*ROC curve comparison of Logistic Regression, Random Forest, and Decision Tree models against a random classifier.*
+
+---
+
 ## 📁 Project Structure
 
 ```text
 Credit_Card_Fraud_Detection/
+├── screenshots/
+│   ├── batch_prediction.png
+│   ├── single_prediction.png
+│   ├── eda_heatmap.png
+│   └── model_evaluation.png
 ├── Credit_Card_Fraud_Detection.ipynb   # Full notebook: EDA, preprocessing, training, evaluation
 ├── app.py                              # Streamlit application
 ├── fraud_detection_bundle.pkl          # Saved model, scaler, and feature columns
 ├── requirements.txt                    # Pinned Python dependencies
+├── .gitignore                          # Files ignored by Git
 └── README.md                           # Project documentation
 ```
 
