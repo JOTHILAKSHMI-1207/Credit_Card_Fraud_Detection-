@@ -200,13 +200,13 @@ During the Streamlit demonstration using the full original dataset:
 
 ### Single Transaction Prediction (Demo)
 
-![Single Transaction Prediction Input](screenshots/single_prediction_input.png)
-
-*Single-transaction demo interface showing the transaction details form, PCA features, and fraud probability threshold.*
-
 ![Single Transaction Prediction Demo](screenshots/single_prediction.png)
 
 *Single-transaction demonstration result with fraud probability, threshold comparison, and instant prediction.*
+
+![Single Transaction Prediction Input](screenshots/single_prediction_input.png)
+
+*Single-transaction demo interface showing the transaction details form, PCA features, and fraud probability threshold.*
 
 ### Exploratory Data Analysis – Correlation Heatmap
 
@@ -229,8 +229,8 @@ Credit_Card_Fraud_Detection/
 ├── screenshots/
 │   ├── batch_prediction_upload.png
 │   ├── batch_prediction.png
-│   ├── single_prediction_input.png
 │   ├── single_prediction.png
+│   ├── single_prediction_input.png
 │   ├── eda_heatmap.png
 │   └── model_evaluation.png
 ├── Credit_Card_Fraud_Detection.ipynb   # Full notebook: EDA, preprocessing, training, evaluation
