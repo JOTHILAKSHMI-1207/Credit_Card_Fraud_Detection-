@@ -190,6 +190,10 @@ During the Streamlit demonstration using the full original dataset:
 
 ### Batch Prediction (CSV Upload)
 
+![Batch Prediction CSV Upload](screenshots/batch_prediction_upload.png)
+
+*Uploading the sample transaction CSV and viewing the prediction summary.*
+
 ![Batch Prediction Results](screenshots/batch_prediction.png)
 
 *Batch prediction on 9 sample transactions: 6 genuine, 3 suspicious, with fraud probability for each transaction.*
@@ -219,6 +223,7 @@ During the Streamlit demonstration using the full original dataset:
 ```text
 Credit_Card_Fraud_Detection/
 ├── screenshots/
+│   ├── batch_prediction_upload.png
 │   ├── batch_prediction.png
 │   ├── single_prediction.png
 │   ├── eda_heatmap.png
